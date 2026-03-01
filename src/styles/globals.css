@@ -1,0 +1,436 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: "Public Sans", sans-serif;
+  background-color: hsl(0, 100%, 100%);
+}
+
+.container1 {
+  position: relative;
+  width: 100%;
+  height: 450px;
+  max-width: 100%; /* Optional, for extra safety */
+  overflow: hidden; /* Prevents any overflow */
+}
+
+.img1,
+.img2 {
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+  display: block; /* Prevents inline spacing issues */
+}
+
+.img2 {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  top: 0;
+  width: calc(100% - 40px);
+  height: 100%;
+}
+
+.top-section {
+  background-color: hsl(0, 0%, 98%);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 10%;
+  padding-top: 5px;
+  padding-left: 20px;
+  z-index: 1;
+  display: flex; /* Make items appear on the same line */
+  justify-content: space-between; /* Opposite ends */
+  align-items: center;
+}
+
+.svg {
+  height: 38px; /* Set SVG size */
+  width: 100px;
+  stroke: gray; /* SVG line color */
+  fill: none; /* Transparent fill */
+}
+.section-one {
+  padding-bottom: 50px;
+}
+.h1 {
+  padding-top: 40px;
+  text-align: center;
+  font-size: 30px;
+}
+.text {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.5;
+  margin-bottom: 30px;
+}
+.container {
+  text-align: center;
+  height: 50px;
+  background-color: hsla(136, 38%, 49%, 1);
+  border-radius: 25px;
+  margin: 0 auto;
+  width: 40%;
+}
+.box1 {
+  text-align: center;
+  color: white;
+  padding-top: 12px;
+}
+.Why-Digitalbank {
+  padding: 40px 40px;
+  background-color: hsl(0, 0%, 98%);
+}
+.h2 {
+  padding-top: 30px;
+  text-align: center;
+  font-size: 30px;
+}
+.img0 {
+  width: 100%;
+  text-align: center;
+  height: 50px;
+}
+.text0 {
+  padding-top: 50px;
+  text-align: center;
+  font-size: 20px;
+}
+.text1 {
+  text-align: center;
+  padding: 30px;
+  opacity: 0.5;
+  margin-bottom: 15px;
+}
+.section-two {
+  padding-bottom: 60px;
+}
+.container2 {
+  position: relative;
+  width: 100%;
+  height: 200px; /* choose a height that looks good */
+  overflow: hidden;
+  border-radius: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  box-sizing: border-box;
+}
+
+.art-img {
+  width: 100%;
+  height: 100%; /* fill container */
+}
+
+.art-img img {
+  width: 100%;
+  height: 100%; /* match container height */
+  object-fit: cover; /* crop to fill, no distortion */
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.art-variant {
+  padding-left: 40px;
+  padding-right: 40px;
+}
+.publisher {
+  padding-top: 20px;
+  opacity: 0.5;
+  font-size: 15px;
+}
+
+.txt {
+  padding-top: 15px;
+  font-size: 18px;
+}
+
+.txt2 {
+  opacity: 0.5;
+  padding-top: 10px;
+  padding-bottom: 30px;
+}
+
+.section-three {
+  background-color: hsl(233, 26%, 24%);
+  padding-bottom: 20px;
+  text-align: center;
+}
+
+.logo-dark {
+  padding-top: 40px;
+}
+
+.mini-img {
+  display: flex;
+  justify-content: center;
+  padding-top: 15px;
+  gap: 20px;
+}
+
+.mini {
+  width: 30px;
+  gap: 20px;
+  height: 30px;
+  display: inline-block;
+}
+
+.detail-section {
+  color: hsl(0, 100%, 100%);
+  padding-top: 20px;
+  line-height: 40px;
+  padding-bottom: 30px;
+}
+
+.card {
+  background: hsl(0, 100%, 100%);
+  margin-bottom: 20px;
+}
+
+.break-2 {
+  padding: 20px 20px 0;
+  background: hsl(220, 16%, 96%);
+}
+.spacer {
+  height: 30px; /* the gap height */
+  width: 100%;
+  background: transparent;
+}
+
+@media screen and (min-width: 700px) {
+  .break-1 {
+    width: 70%;
+    margin: 0 auto;
+    background: hsl(220, 16%, 96%);
+    padding: 30px 30px 0;
+    justify-content: center; /* Only relevant if using flexbox on parent */
+    /* padding-bottom: 0 is included in shorthand above */
+  }
+}
+
+@media screen and (min-width: 700px) {
+  .why-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10%;
+    justify-content: flex-start; /* Correct for left alignment */
+  }
+
+  .why {
+    width: 45%;
+    box-sizing: border-box;
+  }
+}
+
+@media screen and (min-width: 900px) {
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4%;
+    justify-content: flex-start;
+    row-gap: 20px; /* adds space between rows */
+  }
+
+  .break-1 {
+    width: 90%;
+    margin: 0 auto;
+    background: hsl(220, 16%, 96%);
+    padding: 20px 20px 0;
+    justify-content: center;
+  }
+  .why-list {
+    gap: 2%;
+    row-gap: 1px;
+  }
+
+  .why {
+    width: 22%;
+    box-sizing: border-box;
+  }
+  .card {
+    width: 48%;
+    box-sizing: border-box;
+  }
+  .publisher {
+    padding: 0;
+    padding-top: 20px;
+    opacity: 0.5;
+    font-size: 9px;
+  }
+  .txt {
+    padding-top: 15px;
+    font-size: 15px;
+  }
+  .txt2 {
+    opacity: 0.5;
+    padding-top: 10px;
+    padding-bottom: 30px;
+    font-size: 12px;
+  }
+  .img1 {
+    display: none;
+  }
+  .img3 {
+    display: block;
+  }
+  .desktop01 {
+    display: flex;
+    direction: row-reverse;
+    flex-direction: row-reverse;
+  }
+  .section-one {
+    padding-top: 110px;
+    align-content: left;
+  }
+  .svg {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 1040px) {
+  .svg {
+    display: none;
+  }
+  .top-section {
+    position: relative;
+    z-index: 10;
+  }
+  .cards {
+    gap: 3%;
+    row-gap: 0px;
+  }
+  .card {
+    width: 22%;
+    box-sizing: border-box;
+  }
+  .publisher {
+    padding: 0;
+    padding-top: 20px;
+    opacity: 0.5;
+    font-size: 9px;
+  }
+  .txt {
+    padding-top: 15px;
+    font-size: 10px;
+  }
+  .txt2 {
+    opacity: 0.5;
+    padding-top: 10px;
+    padding-bottom: 30px;
+    font-size: 8px;
+  }
+  .why-list {
+    gap: 2%;
+    row-gap: 1px;
+  }
+  .why {
+    width: 20%;
+    box-sizing: border-box;
+    background-color: hsl(0, 100%, 100%);
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 18px;
+  }
+
+  .img0 {
+    width: 100%;
+    text-align: center;
+    padding-top: 20px;
+    padding-left: 30px;
+  }
+  .text0 {
+    padding-top: 40px;
+    text-align: center;
+    font-size: 20px;
+  }
+  .text1 {
+    text-align: center;
+    padding: px;
+    opacity: 0.5;
+    margin-bottom: 15px;
+  }
+  .container2 {
+    position: relative;
+    width: 100%;
+    height: auto; /* keep auto */
+  }
+
+  .art-img img {
+    width: 100%;
+    height: auto; /* keep auto for aspect ratio */
+    display: block;
+  }
+
+  .section-one {
+    padding-top: 110px;
+    text-align: left;
+    position: relative;
+  }
+  .h1 {
+    text-align: left;
+    padding-left: 100px;
+  }
+  .h2 {
+    text-align: left;
+    padding-left: 100px;
+  }
+  .text {
+    text-align: left;
+    padding-left: 100px;
+  }
+  .text0 {
+    padding-top: 20px;
+    text-align: left;
+    font-size: 20px;
+    padding-left: 30px;
+  }
+  .text1 {
+    text-align: left;
+    padding: 30px;
+    opacity: 0.5;
+    margin-bottom: 5px;
+  }
+  .box1 {
+    text-align: center;
+    padding-right: 0px;
+  }
+  .container {
+    height: 50px;
+    background-color: hsla(136, 38%, 49%, 1);
+    border-radius: 25px;
+    width: calc(80% - 40px);
+    justify-content: left;
+  }
+  .img2 {
+    position: absolute;
+    overflow: visible;
+    left: 250px;
+    right: 20px;
+    top: 30px;
+    width: 700px;
+    height: 60%;
+    z-index: 9;
+  }
+  .container1 {
+    position: relative;
+    width: 100%;
+    height: 420px; /* adjust to taste */
+    overflow: visible;
+  }
+  .img3 {
+    display: block;
+    width: 100%;
+    height: 100%;
+    left: 100px;
+    object-fit: cover;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+  }
+}
